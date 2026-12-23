@@ -1,7 +1,9 @@
-﻿settings.json
+settings.json
 bin/
 __pycache__/
 *.pyc
 *.log
+*.bak
+update_report.txt
 .DS_Store
 Thumbs.db
